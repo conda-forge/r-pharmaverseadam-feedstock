@@ -3,7 +3,7 @@
 
 package:
   name: r-pharmaverseadam
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 830af5868a5a622b11b5f38d2becc6da9e6ecd6dbca2a7638018c2eec86c8a4e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
